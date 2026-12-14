@@ -76,6 +76,7 @@ Install vllm (only on the GPU PC):
 ```
 uv pip install vllm --torch-backend=auto
 uv pip install bitsandbytes
+uv pip install vllm-bnb-plugin
 ```
 
 
